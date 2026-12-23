@@ -1,0 +1,19 @@
+# Python environment and caches
+.venv/
+__pycache__/
+
+# VGGT code (people can clone it themselves)
+vggt_repo/
+
+# Photos and big 3D outputs
+photos_old/
+photos_new/
+*.ply
+
+# COLMAP / training working folders
+scene/
+work/
+
+# COLMAP working files
+*.db
+*.bin
